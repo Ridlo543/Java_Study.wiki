@@ -1,6 +1,7 @@
 # How to Run Java Program
 ## 1. Java online compiler
-Yang paling gampang menjalankan program java adlaah dengan online compiler
+Yang paling gampang menjalankan program java adalah dengan online compiler
+karena tidak perlu repot repot instal. Tapi ini hanya boleh untuk latihan dan belajar saja ya..
 beberapa web:
 * https://www.programiz.com/java-programming/online-compiler/
 * https://www.onlinegdb.com/online_java_compiler/
@@ -8,7 +9,7 @@ beberapa web:
 
 
 ## 2. Text editor & IDE
-Kalian bisa meihatnya disini https://github.com/Ridlo543/Java_Study/wiki/3_Java-text-editor-&-IDE
+Kalian bisa meihatnya disini https://github.com/Ridlo543/Java_Study/wiki/4_Java-text-editor-&-IDE <br><br>
 
 # Struktur Syntax
 contoh program:
@@ -82,7 +83,7 @@ Char atau character bisa single karakter huruf atau spesial
 ## Contoh
 ```java
 class Main{
-    public class main void main(String[] args){
+    public static void main(String[] args){
 
         boolean perasaan = true; //boolean hanya bernilai true/false
         String ucapan = "Selamat makan"; //diapit petik 2
@@ -104,3 +105,5 @@ class Main{
     }
 }
 ```
+Hasil<br>
+![tipedata](https://user-images.githubusercontent.com/100811265/190902647-d47c896d-1e35-43f8-8e95-6853bc2420b4.png)
