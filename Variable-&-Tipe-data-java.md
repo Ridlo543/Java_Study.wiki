@@ -1,0 +1,64 @@
+# Variable
+Variable adalah wadah untuk menyimpan sebuah nilai data. 
+Syntax nya:
+>tipedata namaVariable = nilai(value);
+
+contoh:
+```
+int Num1 = 5;    //Num1 adalah variable
+```
+
+---
+
+# Tipe Data
+Seperti halnya bahasa lain, java juga memiliki tipe data, diantaranya:
+
+## 1. Boolean
+Boolean itu tipe data memliki 2 nilai kondisi yaitu true atau false.
+Contoh:
+
+## 2. Bilangan
+* byte 
+bilangan dari -128 to 127
+* short
+bilangan dari -32,768 to 32,767
+* int (integer)
+bilangan dari -2,147,483,648 to 2,147,483,647
+* long
+bilangan dari -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807
+* double
+berupa bilangan decimal yang bisa menyimpan sampai 15 digit desimal
+* float 
+berupa bilangan desimal yang menyimpan sampai 6 atau 7 deigit desimal
+
+## 3. String
+String dalam bahasa mudahnya adalah suatu kalimat
+
+## 4. Char
+Char atau character bisa single karakter huruf atau spesial
+
+## Contoh
+```java
+class Main{
+    public class main void main(String[] args){
+
+        boolean perasaan = true; //boolean hanya bernilai true/false
+        String ucapan = "Selamat makan"; //diapit petik 2
+        char myChar = 'A'; //diapit oleh petik 1
+        int myNum1 = 12;
+        double myNum2 = 1.567d; //diakhiri oleh d menandakan double
+        float myNum3 = 1.52f; //diakhiri f menandakan float
+        long myNum4 = 15000000000L; // diakhiri L menandakan tipe long
+        short myNum5 = 1000; 
+
+        System.out.println("Apakah kamu suka aku?" + perasaan);
+        System.out.println(ucapan);
+        System.out.println(myChar);
+        System.out.println(myNum1);
+        System.out.println(myNum2);
+        System.out.println(myNum3);
+        System.out.println(myNum4);
+        System.out.println(myNum5);
+    }
+}
+```
