@@ -1,7 +1,7 @@
 # Struktur Syntax
 contoh program:
 ```java
-package com.petanikode.program;
+package com.fatisda.program;
 import java.util.Scanner;
 
 class Program {
