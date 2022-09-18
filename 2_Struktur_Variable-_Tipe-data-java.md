@@ -1,3 +1,12 @@
+# How to Run Java Program
+## 1. Java online compiler
+Yang paling gampang menjalankan program java adlaah dengan online compiler
+beberapa web:
+* https://www.programiz.com/java-programming/online-compiler/
+* https://www.onlinegdb.com/online_java_compiler/
+* https://www.jdoodle.com/online-java-compiler/
+## 2. 
+
 # Struktur Syntax
 contoh program:
 ```java
