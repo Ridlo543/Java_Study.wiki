@@ -1,3 +1,33 @@
+# Struktur Syntax
+contoh program:
+```java
+package com.petanikode.program;
+import java.util.Scanner;
+
+class Program {
+    public static void main(String args[]){
+        System.out.println("Hello World");
+    }
+}
+```
+`package` tidak wajib ada. Deklarasi package biasanya dilakukan saat membuat program atau aplikasi besar. 
+
+`impor` tidak wajib ada. ini untuk mengimpor sebuah library ketika dibutuhkan saja
+
+`class` Setiap program harus dibungkus di dalam class agar nanti bisa dibuat menjadi objek. kita akan pelajari nantinya di OOP(object oriented programming) materi lanjutan
+
+`Program` ini adalah nama file nya sekaligus class
+
+`{}` tanda kurawal adalah blok pembungkus
+
+`public statis void main(String args[])` kita lewati dahulu karna terlalu rumit. Akan dijelaskan di materi akhir.
+
+`System.out.println();` `var` adalah statement dan ekspresi sebuah program
+
+
+
+
+---
 # Variable
 Variable adalah wadah untuk menyimpan sebuah nilai data. 
 Syntax nya:
