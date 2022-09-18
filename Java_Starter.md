@@ -8,7 +8,7 @@ Yang pertama kita harus menginstal dulu JDK( Java Development Kit).
 Mengapa? JDK berfungsi untuk melakukan penulisan serta pengembangan program java. Kalau di C namanya include<stdio.h> sebagai library dalam penulisan.
 
  Instalasi untuk perangkat windows:
-1. Download JDK
+### 1. Download JDK
 Menggunakan JDK 8 karena versi yang sudah lama dan stabil. Boleh mendownload yang versi lebih terbaru.
 * klik link ini https://www.oracle.com/java/technologies/downloads/#java8-windows<br>
 <img src="https://user-images.githubusercontent.com/100811265/190884998-1899f6c7-7136-40ba-9041-29c8f64f6bb8.png" 
@@ -21,14 +21,14 @@ Menggunakan JDK 8 karena versi yang sudah lama dan stabil. Boleh mendownload yan
      height="auto" /><br>
 
 
-2. Instal Program JDK yang telah didownload
+### 2. Instal Program JDK yang telah didownload
 Tinggal next, ok saja sesuai default sampai selesai, directory di program files
 buka control panel kemudian klik edit environment<br>
 <img src="https://user-images.githubusercontent.com/100811265/190884985-443419b8-f762-4fab-a112-650ec84038d9.png" 
      width="600" 
      height="auto" /><br>
 
-3. Pemasangan Environment
+### 3. Pemasangan Environment
 * buka control panel kemudian klik edit environment<br>
 <img src="https://user-images.githubusercontent.com/100811265/190884974-7b6ab559-86d8-45fe-b59c-898e5b739c73.png" 
      width="600" 
@@ -54,7 +54,7 @@ buka control panel kemudian klik edit environment<br>
 
 atau copy adress as text pada directory instalasi<br>
 <img src="https://user-images.githubusercontent.com/100811265/190885036-fbc80778-9115-4be6-85b1-fba234df8c61.png" 
-     width="300" 
+     width="700" 
      height="auto" /><br>
 
 * Kemudian Coba jalankan cmd(command prompt)
