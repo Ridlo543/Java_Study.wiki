@@ -1,10 +1,10 @@
 # Output
 Ada beberapa fungsi output yangdisediakan oleh Java:
 
-1. Fungsi `System.out.print()`
-Fungsi ini akan menampilkan teks apa adanya tanpa enter atau baris baru setelahnya
-2. Fungsi System.out.println()
-Fungsi ini akan menampilkan enter atau baris baru setelahnya
+### 1. Fungsi `System.out.print()`
+<br>Fungsi ini akan menampilkan teks apa adanya tanpa enter atau baris baru setelahnya
+### 2. Fungsi `System.out.println()`
+<br>Fungsi ini akan menampilkan enter atau baris baru setelahnya
 
 perhatikan contoh berikut:
 ```java
@@ -17,11 +17,11 @@ public class Main{
     }
 }
 ```
-cobalah run 
+cobalah run<br>
 ![println](https://user-images.githubusercontent.com/100811265/190902380-e4a1901a-f2ec-49b1-9e20-e2159109d932.png)
 
 
-3. Fungsi System.out.format()
+### 3. Fungsi `System.out.format()`<br>
 Fungsi mengambil format
 
 Lebih jelasnya perhatikan contoh berikut:
@@ -48,10 +48,10 @@ public class Main {
 
 
 # Input
-Untuk input, kali ini kita hanya belajar class scanner dahulu saja, karena yang lain terlalu rumit
-
+Untuk input, kali ini kita hanya belajar class scanner dahulu saja, karena yang lain terlalu rumit.<br>
+Ketika ingin mengambil iput harus menggunkan `import java.util.Scanner;`<br>
 langsung praktik aja ya:
-Ketika ingin mengambil iput harus menggunkan `import java.util.Scanner;`
+Cobalah run dan utak atik..
 
 ```java
 import java.util.Scanner;
@@ -93,5 +93,3 @@ public class Main {
 
 }
 ```
-
-Cobalah run dan utak atik..
