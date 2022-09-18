@@ -5,7 +5,10 @@ beberapa web:
 * https://www.programiz.com/java-programming/online-compiler/
 * https://www.onlinegdb.com/online_java_compiler/
 * https://www.jdoodle.com/online-java-compiler/
-## 2. 
+
+
+## 2. Text editor & IDE
+Kalian bisa meihatnya disini https://github.com/Ridlo543/Java_Study/wiki/3_Java-text-editor-&-IDE
 
 # Struktur Syntax
 contoh program:
