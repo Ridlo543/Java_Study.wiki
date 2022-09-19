@@ -3,6 +3,7 @@
 Yang paling gampang menjalankan program java adalah dengan online compiler
 karena tidak perlu repot repot instal. Tapi ini hanya boleh untuk latihan dan belajar saja ya..
 beberapa web:
+* https://www.w3schools.com/java/tryjava.asp?filename=demo_compiler
 * https://www.programiz.com/java-programming/online-compiler/
 * https://www.onlinegdb.com/online_java_compiler/
 * https://www.jdoodle.com/online-java-compiler/
